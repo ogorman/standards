@@ -1,0 +1,38 @@
+Problem Brief - Digitized Standards
+
+Client: UL Solutions
+
+Background: UL Solutions is seeking to build digitized representations of standards to facilitate delivery of solutions to internal and external audiences (see 'Use Cases')
+
+What are Standards:
+
+Standards are documents detailing normative requirements for assessment of conformity for a particular object of conformity assessment. Standards change over time as revisions, corrigenda, amendments, annexes etc. are published. Ultimately standards may be fully revised and new editions may be published. Standards may also be retired and/or replaced by other standards.
+
+Use Cases:
+
+1. Standards Interaction
+
+Allow internal and external users to interact with the content of standards through annotations, discussion threads, addition of commentaries, decisions on interpretation etc. 
+
+Implications - all user sourced content must be persisted with it's historical context.
+
+2. Standards Change Management
+
+Allow internal and external users to view different versions of standards side by side and visually indicate differences. Allow commentary, annototion etc. on the differences as outlined in 'Standards Interaction' but preserve the context (this commentary is commentary on the delta between two versions). 
+
+Implications - This requirement implies the need to preserve versions.
+
+3. Standards Lifecycle
+
+Allow for monitoring of external sources of change. Standards move through a lifecycle that at a high level consists of: proposal (need for change), discussion (discussion of need), draft (draft of change), commentary (commentary & revision on draft), approval (acceptance of change), publication (publication of new version). For some standards there is also an adoption phase as different national authorities adopt the new version of an international standard. The goal is to monitor the standard lifecycle and allow users to view the timeline and predicted future sequence of events associated with the lifecycle. 
+
+Implications - draft versions of the standard will need to be represented.
+
+
+4. Smart Standards
+
+Transform the standard to support the generation of a normative set of requirements from the standard. This normative set of requirements would be used as a basis to:
+
+a. generate a test plan for an object of conformity 
+b. extract rules determining pass / fail criteria for each test in the test plan
+c. automate the evaluation of data arising from testing of the object of conformity to render a conformity verdict

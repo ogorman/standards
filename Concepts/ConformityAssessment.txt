@@ -1,0 +1,59 @@
+CONFORMITY ASSESSMENT
+
+Conformity Assessment (CA) is a process which demonstrates whether a product, service, process, claim, system or person meets relevant requirements. Such requirements are stated in standards, regulations, contracts, programmes, or other normative documents.
+
+Conformity Assessment may be undertaken by different parties:
+
+1st party - which is a self declaration made by, for example, the manufacturer or the service provider
+
+2nd party - which is a declaration made by, for example, the client on the supplier
+
+3rd party - which is a declaration made by independent organizations such as certification body, laboratory, inspection body, accreditation body, etc.
+
+SCHEMES
+
+A scheme is a set of rules and procedures that describes the objects of conformity assessment, identifies the specified requirements and provides the methodology for performing conformity assessment. 
+
+Every scheme has a scheme owner. A scheme owner can be a conformity assessment body itself, a governmental authority, an NGO, an industry association or another body. Examples:
+
+    A manufacturing organization/association could set up a conformity assessment scheme for its products. The motor industry has done this for all suppliers to the motor industry for the manufacture of motor cars. The manufacturing association is the scheme owner. 
+
+    A certification body itself can set up a scheme for the sole use of its clients, an example of this could be a certification body that offers a scheme for “sustainable rural development” or a scheme for “brake service” workshops. The certification body is the scheme owner.
+
+Schemes exist to:
+- differentiate products and services.
+- ensure consistency and enhance confidence in the conformity assessment results.
+- facilitate cross border recognition of conformity assessment results.
+- facilitate market entry.
+- improve market perception for a group of suppliers.
+- reduce costs in business to business transaction.
+- protect the public.
+
+
+
+
+ACTIVITIES
+
+Certification
+
+Certification is the provision by an independent body of written assurance (a certificate) that the product, process, service, or system in question meets specific requirements. Certification is also known as third party conformity assessment.
+
+Testing
+
+Testing is a process to determine one or more characteristics of an object or product. The process is usually performed by a laboratory. For example, blood tests rely on the analysis of a number of characteristics such as the presence of a disease or genetic disorder.
+
+Inspection
+
+Inspection is the regular checking of a product to make sure it meets specified criteria. For example, fire extinguishers need regular inspections to ensure they are safe to use. 
+
+Verification
+
+Verification is intended to check that a product, service, or system meets a set of design specifications.[7][8] In the development phase, verification procedures involve performing special tests to model or simulate a portion, or the entirety, of a product, service, or system, then performing a review or analysis of the modeling results. In the post-development phase, verification procedures involve regularly repeating tests devised specifically to ensure that the product, service, or system continues to meet the initial design requirements, specifications, and regulations as time progresses.[8][9] It is a process that is used to evaluate whether a product, service, or system complies with regulations, specifications, or conditions imposed at the start of a development phase. Verification can be in development, scale-up, or production.
+
+Validation
+Validation is intended to ensure a product, service, or system (or portion thereof, or set thereof) results in a product, service, or system (or portion thereof, or set thereof) that meets the operational needs of the user.[8][10] For a new development flow or verification flow, validation procedures may involve modeling either flow and using simulations to predict faults or gaps that might lead to invalid or incomplete verification or development of a product, service, or system (or portion thereof, or set thereof).[11] A set of validation requirements (as defined by the user), specifications, and regulations may then be used as a basis for qualifying a development flow or verification flow for a product, service, or system (or portion thereof, or set thereof). Additional validation procedures also include those that are designed specifically to ensure that modifications made to an existing qualified development flow or verification flow will have the effect of producing a product, service, or system (or portion thereof, or set thereof) that meets the initial design requirements, specifications, and regulations; these validations help to keep the flow qualified.[citation needed] It is a process of establishing evidence that provides a high degree of assurance that a product, service, or system accomplishes its intended requirements. This often involves acceptance of fitness for purpose with end users and other product stakeholders.
+
+DETAILED DEFINITIONS
+
+https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2000-01.pdf
+
