@@ -9,15 +9,16 @@ Author: oliver.gorman@ul.com
 - Interaction: Provide annotations, threads, expert interpretations, and external decisions anchored to clauses/deltas.
 - Change Management: Deliver side-by-side diffs, delta commentary, and complete lineage.
 - Lifecycle: Track proposal → adoption with timelines, notifications, and forecasts.
-- Automation: Generate test plans from MRRM, evaluate data, and issue auditable verdicts.
+- Automation: Generate test plans from MRRM, evaluate data, and issue auditable verdicts. (evaluation / verdicts resp of SDT?)
 - Artificial Intelligence (AI) Assistant: Permissions-aware search and Q&A with citations and provenance.
 - Security & Tenancy: Enforce Role-Based Access Control (RBAC) and tenant isolation with defaults and explicit cross-tenant sharing.
 - Audit & Provenance: Record reproducible provenance and immutable audit logs.
-- External Integration: Sync requirements, tests, rules, lifecycle events, and verdicts with Product Lifecycle Management (PLM), Quality Management System (QMS), and Enterprise Resource Planning (ERP) systems.
+- External Integration: Sync requirements, rules, lifecycle events with Product Lifecycle Management (PLM) and/or Quality Management System (QMS)
 - Interoperability & Accessibility: Offer Application Programming Interfaces (APIs) via Representational State Transfer (REST) or Graph Query Language (GraphQL), support industry formats, and provide a Web Content Accessibility Guidelines (WCAG)-compliant User Interface (UI) with performance/scalability targets.
 
 ## 2. In-Scope Features (Epics)
-### E1 — Standards Ingestion (Authoritative Sources)
+### E1 — Standards Ingestion & Representation (Authoritative Sources)
+- Goal: Digitize standards and transform to create derivative works (e.g. 'smart standards')
 - Assumptions: Source documents are binary PDF or DOCX files without Digital Rights Management (DRM), from authoritative publishers.
 - Pipeline:
 	1. Import & Metadata: Ingest PDF/DOCX and record core metadata and content hashes.
@@ -153,7 +154,7 @@ Author: oliver.gorman@ul.com
 - NFR-3: Performance — Diffs render within target Service Level Agreements (SLAs); pagination and lazy loading.  
 - NFR-4: Security — RBAC, SSO, data isolation, encryption at rest/in transit.  
 - NFR-5: Compliance — Respect licensing and copyright constraints on standards content.  
-- NFR-6: Interoperability — Import formats (PDF, DOCX, Extensible Markup Language (XML) / Standard Generalized Markup Language (SGML)), export APIs (REST/GraphQL), and interoperability with PLM, QMS, and ERP systems via industry-standard data interchange formats (e.g., Standard for the Exchange of Product Data (STEP, ISO 10303), Product Lifecycle Management XML (PLMXML), Business to Manufacturing Markup Language (B2MML) / Enterprise-Control System Integration (ISA‑95) formalized as International Electrotechnical Commission (IEC) 62264, Electronic Data Interchange (EDI): ANSI X12 / UN/EDIFACT, Open Data Protocol (OData), Open Platform Communications Unified Architecture (OPC UA)).  
+- NFR-6: Interoperability — Import formats (PDF, DOCX, Extensible Markup Language (XML) / Standard Generalized Markup Language (SGML)), export APIs (REST/GraphQL), and interoperability with PLM and/or QMS via industry-standard data interchange formats 
 - NFR-7: Accessibility — WCAG-compliant UI for reading and interaction.  
 - NFR-8: Observability — Logging, metrics, and tracing across services.
 
